@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Piyano Sınav Asistanı: Çalışma rehberi</title>
+<meta name="description" content="Trinity, ABRSM, LCME ve RCM piyano sınavları için puan dağılımı, çalışma önerileri ve çekim kuralları.">
+<link rel="stylesheet" href="yazi.css">
+<style>
+body{margin:0}
+a{color:#111114}a:hover{color:#B3132B}
+button{font-family:inherit;cursor:pointer}
+.tus{transition:transform .16s ease-out}
+.dar{display:none}
+@media (max-width:759px){.genis{display:none}.dar{display:block}}
+@media (prefers-reduced-motion:reduce){.tus{transition:none}}
+.tus{background:#DCDCE1}.tus[aria-pressed=true]{background:#FFFFFF;transform:translateY(12px)}
+.nokta{width:12px;height:12px;border-radius:6px}.tus[aria-pressed=true] .nokta{background:#B3132B}
+.tus:focus-visible{outline:3px solid #B3132B;outline-offset:-6px}
+</style>
+<script src="rehber.js" defer></script>
+</head>
+<body>
+<div style="min-height: 100vh; box-sizing: border-box; background: #FFFFFF; color: #111114; font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 27px">
+  <header style="background: #111114; color: #FFFFFF">
+    <div style="max-width: 1120px; margin: 0 auto; padding: 12px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 24px">
+      <span style="font-size: 17px; font-weight: 700">Piyano Sınav Asistanı</span>
+      <nav aria-label="Sayfalar" style="display: flex; flex-wrap: wrap; gap: 4px 24px"><a href="index.html" style="min-height: 44px; display: flex; align-items: center; color: #FFFFFF; text-decoration: underline; text-underline-offset: 6px; font-size: 16px">Çalışma rehberi</a><a href="lisanslar.html" style="min-height: 44px; display: flex; align-items: center; color: #FFFFFF; text-decoration: none; text-underline-offset: 6px; font-size: 16px">Lisanslar</a></nav>
+    </div>
+  </header>
+
+  <section style="background: #111114; color: #FFFFFF; padding-top: 48px; overflow: hidden">
+    <div style="max-width: 1120px; margin: 0 auto; padding: 0 24px">
+      <h1 style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: clamp(48px, 9vw, 112px); line-height: 1">Çalışma rehberi</h1>
+      <p style="margin: 16px 0 36px; font-size: 19px; line-height: 28px; color: #C9C9D1">Sınavınızın tuşuna basın.</p>
+    </div>
+    <div aria-hidden="true" style="height: 12px; background: #B3132B"></div>
+    <div style="max-width: 1168px; margin: 0 auto; padding: 0 6px 22px; position: relative; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px">
+      
+        <button type="button" class="tus" data-sinav="trinity" aria-label="Trinity, 3 eser ve teknik çalışma" aria-pressed="true" style="position: relative; height: clamp(230px, 27vw, 320px); border: 0; border-radius: 0 0 12px 12px; color: #111114; padding: 0 4px 20px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 2px">
+          <span style="font-size: clamp(15px, 2.200vw, 24px); line-height: 1.250; font-weight: 700">Trinity</span>
+          <span style="font-size: clamp(12px, 1.400vw, 16px); line-height: 1.350; color: #4A4A52; min-height: 2.700em">3 eser + teknik</span>
+          <span class="nokta"></span>
+        </button>
+      
+        <button type="button" class="tus" data-sinav="trinity-4-eser" aria-label="Trinity, 4 eser" aria-pressed="false" style="position: relative; height: clamp(230px, 27vw, 320px); border: 0; border-radius: 0 0 12px 12px; color: #111114; padding: 0 4px 20px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 2px">
+          <span style="font-size: clamp(15px, 2.200vw, 24px); line-height: 1.250; font-weight: 700">Trinity</span>
+          <span style="font-size: clamp(12px, 1.400vw, 16px); line-height: 1.350; color: #4A4A52; min-height: 2.700em">4 eser</span>
+          <span class="nokta"></span>
+        </button>
+      
+        <button type="button" class="tus" data-sinav="abrsm" aria-label="ABRSM, 4 eser" aria-pressed="false" style="position: relative; height: clamp(230px, 27vw, 320px); border: 0; border-radius: 0 0 12px 12px; color: #111114; padding: 0 4px 20px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 2px">
+          <span style="font-size: clamp(15px, 2.200vw, 24px); line-height: 1.250; font-weight: 700">ABRSM</span>
+          <span style="font-size: clamp(12px, 1.400vw, 16px); line-height: 1.350; color: #4A4A52; min-height: 2.700em">4 eser</span>
+          <span class="nokta"></span>
+        </button>
+      
+        <button type="button" class="tus" data-sinav="lcme" aria-label="LCME, 3 eser ve teknik çalışma" aria-pressed="false" style="position: relative; height: clamp(230px, 27vw, 320px); border: 0; border-radius: 0 0 12px 12px; color: #111114; padding: 0 4px 20px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 2px">
+          <span style="font-size: clamp(15px, 2.200vw, 24px); line-height: 1.250; font-weight: 700">LCME</span>
+          <span style="font-size: clamp(12px, 1.400vw, 16px); line-height: 1.350; color: #4A4A52; min-height: 2.700em">3 eser + teknik</span>
+          <span class="nokta"></span>
+        </button>
+      
+        <button type="button" class="tus" data-sinav="rcm" aria-label="RCM, canlı sınav" aria-pressed="false" style="position: relative; height: clamp(230px, 27vw, 320px); border: 0; border-radius: 0 0 12px 12px; color: #111114; padding: 0 4px 20px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 2px">
+          <span style="font-size: clamp(15px, 2.200vw, 24px); line-height: 1.250; font-weight: 700">RCM</span>
+          <span style="font-size: clamp(12px, 1.400vw, 16px); line-height: 1.350; color: #4A4A52; min-height: 2.700em">canlı sınav</span>
+          <span class="nokta"></span>
+        </button>
+      
+      
+        <span aria-hidden="true" style="position: absolute; top: 0; left: 20%; width: 11%; height: 48%; margin-left: -5.500%; border-radius: 0 0 8px 8px; background: #111114; pointer-events: none"></span>
+      
+        <span aria-hidden="true" style="position: absolute; top: 0; left: 40%; width: 11%; height: 48%; margin-left: -5.500%; border-radius: 0 0 8px 8px; background: #111114; pointer-events: none"></span>
+      
+        <span aria-hidden="true" style="position: absolute; top: 0; left: 80%; width: 11%; height: 48%; margin-left: -5.500%; border-radius: 0 0 8px 8px; background: #111114; pointer-events: none"></span>
+      
+    </div>
+  </section>
+
+  <main>
+  <div class="sinav" id="trinity">
+    <section style="max-width: 1120px; margin: 0 auto; padding: 64px 24px 0">
+      <h2 style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: clamp(32px, 4.600vw, 52px); line-height: 1.120">Trinity, 3 eser ve teknik çalışma</h2>
+      <p style="margin: 12px 0 0; max-width: 620px; font-size: 19px; line-height: 30px; color: #3F3F47">Kayıtlı video. Üç eser, teknik çalışma ve programın bütünü puanlanır.</p>
+      
+        <div style="margin-top: 36px">
+          <div style="display: flex; gap: 4px; height: 148px">
+            
+              <div style="flex: 22 1 0; min-width: 0; border-radius: 0 0 10px 10px; background: #111114; color: #FFFFFF; padding: 12px 4px 12px 10px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden">
+                <span class="genis" style="font-size: 15px; line-height: 20px">Eser 1</span><span class="dar"></span>
+                <span style="font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(22px, 4vw, 44px); line-height: 1">22</span>
+              </div>
+            
+              <div style="flex: 22 1 0; min-width: 0; border-radius: 0 0 10px 10px; background: #111114; color: #FFFFFF; padding: 12px 4px 12px 10px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden">
+                <span class="genis" style="font-size: 15px; line-height: 20px">Eser 2</span><span class="dar"></span>
+                <span style="font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(22px, 4vw, 44px); line-height: 1">22</span>
+              </div>
+            
+              <div style="flex: 22 1 0; min-width: 0; border-radius: 0 0 10px 10px; background: #111114; color: #FFFFFF; padding: 12px 4px 12px 10px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden">
+                <span class="genis" style="font-size: 15px; line-height: 20px">Eser 3</span><span class="dar"></span>
+                <span style="font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(22px, 4vw, 44px); line-height: 1">22</span>
+              </div>
+            
+              <div style="flex: 14 1 0; min-width: 0; border-radius: 0 0 10px 10px; background: #62626C; color: #FFFFFF; padding: 12px 4px 12px 10px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden">
+                <span class="genis" style="font-size: 15px; line-height: 20px">Teknik çalışma</span><span class="dar"></span>
+                <span style="font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(22px, 4vw, 44px); line-height: 1">14</span>
+              </div>
+            
+              <div style="flex: 10 1 0; min-width: 0; border-radius: 0 0 10px 10px; background: #62626C; color: #FFFFFF; padding: 12px 4px 12px 10px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden">
+                <span class="genis" style="font-size: 15px; line-height: 20px">Sunum ve odak</span><span class="dar"></span>
+                <span style="font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(22px, 4vw, 44px); line-height: 1">10</span>
+              </div>
+            
+              <div style="flex: 10 1 0; min-width: 0; border-radius: 0 0 10px 10px; background: #62626C; color: #FFFFFF; padding: 12px 4px 12px 10px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden">
+                <span class="genis" style="font-size: 15px; line-height: 20px">Müzikal farkındalık</span><span class="dar"></span>
+                <span style="font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(22px, 4vw, 44px); line-height: 1">10</span>
+              </div>
+            
+          </div>
+          <p class="dar" style="margin: 12px 0 0; font-size: 15px; line-height: 24px; color: #4A4A52">Soldan sağa: Eser 1, Eser 2, Eser 3, Teknik çalışma, Sunum ve odak, Müzikal farkındalık</p>
+        </div>
+      
+      <p style="margin: 16px 0 0; font-size: 16px; line-height: 24px; color: #4A4A52">Dereceler: Pass 60, Merit 75, Distinction 87</p>
+    </section>
+
+    <section style="max-width: 1120px; margin: 0 auto; padding: 72px 24px 80px">
+      <h2 style="margin: 0 0 32px; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3.800vw, 42px); line-height: 1.150">Nasıl çalışmalı?</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 40px 48px">
+        
+          <div>
+            <svg aria-hidden="true" viewBox="0 0 300 130" style="display: block; width: 100%; max-width: 340px; height: auto">
+              <path d="M0 35H300M0 50H300M0 65H300M0 80H300M0 95H300" fill="none" stroke="#C9C9D1" stroke-width="1"></path>
+              <path d="M47 80V42M91 72V34M121 65V103M165 58V96M223 72V34M267 80V42" fill="none" stroke="#111114" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M32 80a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM76 72a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM120 65a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM164 58a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM208 72a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM252 80a8 6 0 1 0 16 0a8 6 0 1 0 -16 0Z" fill="#111114"></path>
+              <path d="M150 108L20 118L150 128M160 108L282 118L160 128" fill="none" stroke="#B3132B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            <h3 style="margin: 18px 0 0; font-size: 21px; line-height: 28px; font-weight: 700">Karakter ve nüansa zaman ayırın</h3>
+            <p style="margin: 6px 0 0; color: #3F3F47">Her eserde en yüksek pay iletişim ve yorumdadır. Notalar oturunca üslup ve nüans çalışın.</p>
+          </div>
+        
+          <div>
+            <svg aria-hidden="true" viewBox="0 0 300 130" style="display: block; width: 100%; max-width: 340px; height: auto">
+              <path d="M0 35H300M0 50H300M0 65H300M0 80H300M0 95H300" fill="none" stroke="#C9C9D1" stroke-width="1"></path>
+              <path d="M43 80V42M87 72V34M117 58V96M161 50V88M205 58V96M263 72V34" fill="none" stroke="#111114" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M28 80a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM72 72a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM116 58a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM160 50a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM204 58a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM248 72a8 6 0 1 0 16 0a8 6 0 1 0 -16 0Z" fill="#111114"></path>
+              <path d="M28 26C90 2 200 2 266 26" fill="none" stroke="#B3132B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            <h3 style="margin: 18px 0 0; font-size: 21px; line-height: 28px; font-weight: 700">Akışı koruyun</h3>
+            <p style="margin: 6px 0 0; color: #3F3F47">Trinity kusursuzluk değil, doğruluk ve denetim arar. Küçük bir kaymadan sonra devam etmek, durup düzeltmekten değerlidir.</p>
+          </div>
+        
+          <div>
+            <svg aria-hidden="true" viewBox="0 0 300 130" style="display: block; width: 100%; max-width: 340px; height: auto">
+              <path d="M0 35H300M0 50H300M0 65H300M0 80H300M0 95H300" fill="none" stroke="#C9C9D1" stroke-width="1"></path>
+              <path d="M29 65V103M83 72V34M123 80V42M189 58V96M229 65V103M283 72V34" fill="none" stroke="#111114" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M28 65a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM68 72a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM108 80a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM188 58a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM228 65a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM268 72a8 6 0 1 0 16 0a8 6 0 1 0 -16 0Z" fill="#111114"></path>
+              <path d="M160 18C170 18 170 32 157 38" fill="none" stroke="#B3132B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            <h3 style="margin: 18px 0 0; font-size: 21px; line-height: 28px; font-weight: 700">Geçişleri çalışın</h3>
+            <p style="margin: 6px 0 0; color: #3F3F47">Sunum ve odak puanı, eserlerle teknik çalışma arasındaki geçişe de bakar.</p>
+          </div>
+        
+      </div>
+    </section>
+
+    <section style="background: #111114; color: #FFFFFF">
+      <div style="max-width: 1120px; margin: 0 auto; padding: 72px 24px; display: flex; flex-wrap: wrap; gap: 48px 72px; align-items: center">
+        <svg role="img" aria-label="Kamera yandan bakar: yüz, eller ve klavyenin tamamı kadrajda" viewBox="0 0 460 300" style="flex: 1 1 340px; min-width: 0; max-width: 520px; height: auto">
+          <path d="M2 40V2H40M420 2H458V40M458 260V298H420M40 298H2V260" fill="none" stroke="#FF5468" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path d="M300 62H400V262H300V172H232V150H300Z" fill="#FFFFFF"></path>
+          <path d="M232 150H300V158H232Z" fill="#B3132B"></path>
+          <path d="M244 172V262" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"></path>
+          <circle cx="140" cy="72" r="24" fill="#C9C9D1"></circle>
+          <path d="M136 108C118 130 116 168 122 196H196L204 258M140 118C158 146 186 152 238 146" fill="none" stroke="#C9C9D1" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path d="M84 214H172M98 218V262M158 218V262" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"></path>
+        </svg>
+        <div style="flex: 1 1 380px; min-width: 0">
+          <h2 style="margin: 0 0 16px; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3.800vw, 42px); line-height: 1.150">Çekim kuralları</h2>
+          <ul style="margin: 0; padding: 0; list-style: none"><li style="padding: 13px 0; border-bottom: 1px solid #3A3A42; font-size: 18px; line-height: 27px">Tek, kesintisiz kayıt; kurgu ve duraklatma yok.</li><li style="padding: 13px 0; border-bottom: 1px solid #3A3A42; font-size: 18px; line-height: 27px">Sözlü tanıtım yok: notayı kameraya gösterip başlayın.</li><li style="padding: 13px 0; border-bottom: 1px solid #3A3A42; font-size: 18px; line-height: 27px">Yandan çekim: yüz, iki el ve klavyenin tamamı görünmeli.</li><li style="padding: 13px 0; border-bottom: 1px solid #3A3A42; font-size: 18px; line-height: 27px">Yankı, kompresör ya da gürültü azaltma kullanılmaz.</li><li style="padding: 13px 0; border-bottom: 1px solid #3A3A42; font-size: 18px; line-height: 27px">MP4 veya MOV, en fazla 3 GB.</li></ul>
+        </div>
+      </div>
+    </section>
+  </div>
+  <div class="sinav" id="trinity-4-eser" hidden>
+    <section style="max-width: 1120px; margin: 0 auto; padding: 64px 24px 0">
+      <h2 style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: clamp(32px, 4.600vw, 52px); line-height: 1.120">Trinity, 4 eser</h2>
+      <p style="margin: 12px 0 0; max-width: 620px; font-size: 19px; line-height: 30px; color: #3F3F47">Kayıtlı video. Yalnızca dört eser puanlanır.</p>
+      
+        <div style="margin-top: 36px">
+          <div style="display: flex; gap: 4px; height: 148px">
+            
+              <div style="flex: 25 1 0; min-width: 0; border-radius: 0 0 10px 10px; background: #111114; color: #FFFFFF; padding: 12px 4px 12px 10px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden">
+                <span class="genis" style="font-size: 15px; line-height: 20px">Eser 1</span><span class="dar"></span>
+                <span style="font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(22px, 4vw, 44px); line-height: 1">25</span>
+              </div>
+            
+              <div style="flex: 25 1 0; min-width: 0; border-radius: 0 0 10px 10px; background: #111114; color: #FFFFFF; padding: 12px 4px 12px 10px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden">
+                <span class="genis" style="font-size: 15px; line-height: 20px">Eser 2</span><span class="dar"></span>
+                <span style="font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(22px, 4vw, 44px); line-height: 1">25</span>
+              </div>
+            
+              <div style="flex: 25 1 0; min-width: 0; border-radius: 0 0 10px 10px; background: #111114; color: #FFFFFF; padding: 12px 4px 12px 10px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden">
+                <span class="genis" style="font-size: 15px; line-height: 20px">Eser 3</span><span class="dar"></span>
+                <span style="font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(22px, 4vw, 44px); line-height: 1">25</span>
+              </div>
+            
+              <div style="flex: 25 1 0; min-width: 0; border-radius: 0 0 10px 10px; background: #111114; color: #FFFFFF; padding: 12px 4px 12px 10px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden">
+                <span class="genis" style="font-size: 15px; line-height: 20px">Eser 4</span><span class="dar"></span>
+                <span style="font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(22px, 4vw, 44px); line-height: 1">25</span>
+              </div>
+            
+          </div>
+          <p class="dar" style="margin: 12px 0 0; font-size: 15px; line-height: 24px; color: #4A4A52">Soldan sağa: Eser 1, Eser 2, Eser 3, Eser 4</p>
+        </div>
+      
+      <p style="margin: 16px 0 0; font-size: 16px; line-height: 24px; color: #4A4A52">Dereceler: Pass 60, Merit 75, Distinction 87</p>
+    </section>
+
+    <section style="max-width: 1120px; margin: 0 auto; padding: 72px 24px 80px">
+      <h2 style="margin: 0 0 32px; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3.800vw, 42px); line-height: 1.150">Nasıl çalışmalı?</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 40px 48px">
+        
+          <div>
+            <svg aria-hidden="true" viewBox="0 0 300 130" style="display: block; width: 100%; max-width: 340px; height: auto">
+              <path d="M0 35H300M0 50H300M0 65H300M0 80H300M0 95H300" fill="none" stroke="#C9C9D1" stroke-width="1"></path>
+              <path d="M47 80V42M91 72V34M121 65V103M165 58V96M223 72V34M267 80V42" fill="none" stroke="#111114" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M32 80a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM76 72a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM120 65a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM164 58a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM208 72a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM252 80a8 6 0 1 0 16 0a8 6 0 1 0 -16 0Z" fill="#111114"></path>
+              <path d="M150 108L20 118L150 128M160 108L282 118L160 128" fill="none" stroke="#B3132B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            <h3 style="margin: 18px 0 0; font-size: 21px; line-height: 28px; font-weight: 700">Karakter ve nüansa zaman ayırın</h3>
+            <p style="margin: 6px 0 0; color: #3F3F47">Her eserin 25 puanından 9’u iletişim ve yorumdan gelir.</p>
+          </div>
+        
+          <div>
+            <svg aria-hidden="true" viewBox="0 0 300 130" style="display: block; width: 100%; max-width: 340px; height: auto">
+              <path d="M0 35H300M0 50H300M0 65H300M0 80H300M0 95H300" fill="none" stroke="#C9C9D1" stroke-width="1"></path>
+              <path d="M43 80V42M87 72V34M117 58V96M161 50V88M205 58V96M263 72V34" fill="none" stroke="#111114" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M28 80a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM72 72a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM116 58a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM160 50a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM204 58a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM248 72a8 6 0 1 0 16 0a8 6 0 1 0 -16 0Z" fill="#111114"></path>
+              <path d="M28 26C90 2 200 2 266 26" fill="none" stroke="#B3132B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            <h3 style="margin: 18px 0 0; font-size: 21px; line-height: 28px; font-weight: 700">Akışı koruyun</h3>
+            <p style="margin: 6px 0 0; color: #3F3F47">Trinity kusursuzluk değil, doğruluk ve denetim arar. Küçük bir kaymadan sonra devam etmek, durup düzeltmekten değerlidir.</p>
+          </div>
+        
+      </div>
+    </section>
+
+    <section style="background: #111114; color: #FFFFFF">
+      <div style="max-width: 1120px; margin: 0 auto; padding: 72px 24px; display: flex; flex-wrap: wrap; gap: 48px 72px; align-items: center">
+        <svg role="img" aria-label="Kamera yandan bakar: yüz, eller ve klavyenin tamamı kadrajda" viewBox="0 0 460 300" style="flex: 1 1 340px; min-width: 0; max-width: 520px; height: auto">
+          <path d="M2 40V2H40M420 2H458V40M458 260V298H420M40 298H2V260" fill="none" stroke="#FF5468" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path d="M300 62H400V262H300V172H232V150H300Z" fill="#FFFFFF"></path>
+          <path d="M232 150H300V158H232Z" fill="#B3132B"></path>
+          <path d="M244 172V262" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"></path>
+          <circle cx="140" cy="72" r="24" fill="#C9C9D1"></circle>
+          <path d="M136 108C118 130 116 168 122 196H196L204 258M140 118C158 146 186 152 238 146" fill="none" stroke="#C9C9D1" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path d="M84 214H172M98 218V262M158 218V262" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"></path>
+        </svg>
+        <div style="flex: 1 1 380px; min-width: 0">
+          <h2 style="margin: 0 0 16px; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3.800vw, 42px); line-height: 1.150">Çekim kuralları</h2>
+          <ul style="margin: 0; padding: 0; list-style: none"><li style="padding: 13px 0; border-bottom: 1px solid #3A3A42; font-size: 18px; line-height: 27px">Tek, kesintisiz kayıt; kurgu ve duraklatma yok.</li><li style="padding: 13px 0; border-bottom: 1px solid #3A3A42; font-size: 18px; line-height: 27px">Sözlü tanıtım yok: notayı kameraya gösterip başlayın.</li><li style="padding: 13px 0; border-bottom: 1px solid #3A3A42; font-size: 18px; line-height: 27px">Yandan çekim: yüz, iki el ve klavyenin tamamı görünmeli.</li><li style="padding: 13px 0; border-bottom: 1px solid #3A3A42; font-size: 18px; line-height: 27px">Yankı, kompresör ya da gürültü azaltma kullanılmaz.</li><li style="padding: 13px 0; border-bottom: 1px solid #3A3A42; font-size: 18px; line-height: 27px">MP4 veya MOV, en fazla 3 GB.</li></ul>
+        </div>
+      </div>
+    </section>
+  </div>
+  <div class="sinav" id="abrsm" hidden>
+    <section style="max-width: 1120px; margin: 0 auto; padding: 64px 24px 0">
+      <h2 style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: clamp(32px, 4.600vw, 52px); line-height: 1.120">ABRSM, 4 eser</h2>
+      <p style="margin: 12px 0 0; max-width: 620px; font-size: 19px; line-height: 30px; color: #3F3F47">Kayıtlı video. Dört eser ve programın bütünü puanlanır; gam, deşifre ve işitme yoktur.</p>
+      
+        <div style="margin-top: 36px">
+          <div style="display: flex; gap: 4px; height: 148px">
+            
+              <div style="flex: 30 1 0; min-width: 0; border-radius: 0 0 10px 10px; background: #111114; color: #FFFFFF; padding: 12px 4px 12px 10px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden">
+                <span class="genis" style="font-size: 15px; line-height: 20px">Eser 1</span><span class="dar"></span>
+                <span style="font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(22px, 4vw, 44px); line-height: 1">30</span>
+              </div>
+            
+              <div style="flex: 30 1 0; min-width: 0; border-radius: 0 0 10px 10px; background: #111114; color: #FFFFFF; padding: 12px 4px 12px 10px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden">
+                <span class="genis" style="font-size: 15px; line-height: 20px">Eser 2</span><span class="dar"></span>
+                <span style="font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(22px, 4vw, 44px); line-height: 1">30</span>
+              </div>
+            
+              <div style="flex: 30 1 0; min-width: 0; border-radius: 0 0 10px 10px; background: #111114; color: #FFFFFF; padding: 12px 4px 12px 10px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden">
+                <span class="genis" style="font-size: 15px; line-height: 20px">Eser 3</span><span class="dar"></span>
+                <span style="font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(22px, 4vw, 44px); line-height: 1">30</span>
+              </div>
+            
+              <div style="flex: 30 1 0; min-width: 0; border-radius: 0 0 10px 10px; background: #111114; color: #FFFFFF; padding: 12px 4px 12px 10px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden">
+                <span class="genis" style="font-size: 15px; line-height: 20px">Eser 4</span><span class="dar"></span>
+                <span style="font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(22px, 4vw, 44px); line-height: 1">30</span>
+              </div>
+            
+              <div style="flex: 30 1 0; min-width: 0; border-radius: 0 0 10px 10px; background: #62626C; color: #FFFFFF; padding: 12px 4px 12px 10px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden">
+                <span class="genis" style="font-size: 15px; line-height: 20px">Bütün olarak performans</span><span class="dar"></span>
+                <span style="font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(22px, 4vw, 44px); line-height: 1">30</span>
+              </div>
+            
+          </div>
+          <p class="dar" style="margin: 12px 0 0; font-size: 15px; line-height: 24px; color: #4A4A52">Soldan sağa: Eser 1, Eser 2, Eser 3, Eser 4, Bütün olarak performans</p>
+        </div>
+      
+      <p style="margin: 16px 0 0; font-size: 16px; line-height: 24px; color: #4A4A52">Dereceler: Pass 100, Merit 120, Distinction 130</p>
+    </section>
+
+    <section style="max-width: 1120px; margin: 0 auto; padding: 72px 24px 80px">
+      <h2 style="margin: 0 0 32px; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3.800vw, 42px); line-height: 1.150">Nasıl çalışmalı?</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 40px 48px">
+        
+          <div>
+            <svg aria-hidden="true" viewBox="0 0 300 130" style="display: block; width: 100%; max-width: 340px; height: auto">
+              <path d="M0 35H300M0 50H300M0 65H300M0 80H300M0 95H300" fill="none" stroke="#C9C9D1" stroke-width="1"></path>
+              <path d="M39 88V50M69 95V57M99 88V50M193 42V80M219 35V73M245 42V80M271 35V73" fill="none" stroke="#111114" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M24 88a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM54 95a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM84 88a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM192 42a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM218 35a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM244 42a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM270 35a8 6 0 1 0 16 0a8 6 0 1 0 -16 0Z" fill="#111114"></path>
+              <path d="M146 20V112" fill="none" stroke="#B3132B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            <h3 style="margin: 18px 0 0; font-size: 21px; line-height: 28px; font-weight: 700">Zıt karakterde eserler seçin</h3>
+            <p style="margin: 6px 0 0; color: #3F3F47">Program üç liste eseri ve seviyeye uygun bir serbest eserden oluşur.</p>
+          </div>
+        
+          <div>
+            <svg aria-hidden="true" viewBox="0 0 300 130" style="display: block; width: 100%; max-width: 340px; height: auto">
+              <path d="M0 35H300M0 50H300M0 65H300M0 80H300M0 95H300" fill="none" stroke="#C9C9D1" stroke-width="1"></path>
+              <path d="M53 58V96M157 80V42M233 42V80" fill="none" stroke="#111114" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M52 58a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM142 80a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM232 42a8 6 0 1 0 16 0a8 6 0 1 0 -16 0Z" fill="#111114"></path>
+              <path d="M44 116H76M134 116H166M224 116H256" fill="none" stroke="#B3132B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            <h3 style="margin: 18px 0 0; font-size: 21px; line-height: 28px; font-weight: 700">Sıralamayı planlayın</h3>
+            <p style="margin: 6px 0 0; color: #3F3F47">En güvendiğiniz eserle açın, güçlü bir eserle kapatın.</p>
+          </div>
+        
+          <div>
+            <svg aria-hidden="true" viewBox="0 0 300 130" style="display: block; width: 100%; max-width: 340px; height: auto">
+              <path d="M0 35H300M0 50H300M0 65H300M0 80H300M0 95H300" fill="none" stroke="#C9C9D1" stroke-width="1"></path>
+              <path d="M29 65V103M83 72V34M123 80V42M189 58V96M229 65V103M283 72V34" fill="none" stroke="#111114" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M28 65a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM68 72a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM108 80a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM188 58a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM228 65a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM268 72a8 6 0 1 0 16 0a8 6 0 1 0 -16 0Z" fill="#111114"></path>
+              <path d="M160 18C170 18 170 32 157 38" fill="none" stroke="#B3132B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            <h3 style="margin: 18px 0 0; font-size: 21px; line-height: 28px; font-weight: 700">Eser aralarını da çalışın</h3>
+            <p style="margin: 6px 0 0; color: #3F3F47">Kısa ve sakin bir nefes payı bırakın; geçişler programın parçasıdır.</p>
+          </div>
+        
+      </div>
+    </section>
+
+    <section style="background: #111114; color: #FFFFFF">
+      <div style="max-width: 1120px; margin: 0 auto; padding: 72px 24px; display: flex; flex-wrap: wrap; gap: 48px 72px; align-items: center">
+        <svg role="img" aria-label="Kamera yandan bakar: yüz, eller ve klavyenin tamamı kadrajda" viewBox="0 0 460 300" style="flex: 1 1 340px; min-width: 0; max-width: 520px; height: auto">
+          <path d="M2 40V2H40M420 2H458V40M458 260V298H420M40 298H2V260" fill="none" stroke="#FF5468" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path d="M300 62H400V262H300V172H232V150H300Z" fill="#FFFFFF"></path>
+          <path d="M232 150H300V158H232Z" fill="#B3132B"></path>
+          <path d="M244 172V262" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"></path>
+          <circle cx="140" cy="72" r="24" fill="#C9C9D1"></circle>
+          <path d="M136 108C118 130 116 168 122 196H196L204 258M140 118C158 146 186 152 238 146" fill="none" stroke="#C9C9D1" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path d="M84 214H172M98 218V262M158 218V262" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"></path>
+        </svg>
+        <div style="flex: 1 1 380px; min-width: 0">
+          <h2 style="margin: 0 0 16px; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3.800vw, 42px); line-height: 1.150">Çekim kuralları</h2>
+          <ul style="margin: 0; padding: 0; list-style: none"><li style="padding: 13px 0; border-bottom: 1px solid #3A3A42; font-size: 18px; line-height: 27px">Tek, kesintisiz çekim; kurgu yok.</li><li style="padding: 13px 0; border-bottom: 1px solid #3A3A42; font-size: 18px; line-height: 27px">Serbest eserin ilk sayfasını gösterin, kendinizi ve eserleri tanıtın.</li><li style="padding: 13px 0; border-bottom: 1px solid #3A3A42; font-size: 18px; line-height: 27px">Program süre sınırını aşmamalı.</li><li style="padding: 13px 0; border-bottom: 1px solid #3A3A42; font-size: 18px; line-height: 27px">18 yaş altında çekimi bir yetişkin denetler.</li></ul>
+        </div>
+      </div>
+    </section>
+  </div>
+  <div class="sinav" id="lcme" hidden>
+    <section style="max-width: 1120px; margin: 0 auto; padding: 64px 24px 0">
+      <h2 style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: clamp(32px, 4.600vw, 52px); line-height: 1.120">LCME, 3 eser ve teknik çalışma</h2>
+      <p style="margin: 12px 0 0; max-width: 620px; font-size: 19px; line-height: 30px; color: #3F3F47">Kayıtlı video. Teknik çalışma, üç eser ve sonda kısa bir sohbet.</p>
+      
+        <div style="margin-top: 36px">
+          <div style="display: flex; gap: 4px; height: 148px">
+            
+              <div style="flex: 15 1 0; min-width: 0; border-radius: 0 0 10px 10px; background: #62626C; color: #FFFFFF; padding: 12px 4px 12px 10px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden">
+                <span class="genis" style="font-size: 15px; line-height: 20px">Teknik çalışma</span><span class="dar"></span>
+                <span style="font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(22px, 4vw, 44px); line-height: 1">15</span>
+              </div>
+            
+              <div style="flex: 25 1 0; min-width: 0; border-radius: 0 0 10px 10px; background: #111114; color: #FFFFFF; padding: 12px 4px 12px 10px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden">
+                <span class="genis" style="font-size: 15px; line-height: 20px">Eser 1</span><span class="dar"></span>
+                <span style="font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(22px, 4vw, 44px); line-height: 1">25</span>
+              </div>
+            
+              <div style="flex: 25 1 0; min-width: 0; border-radius: 0 0 10px 10px; background: #111114; color: #FFFFFF; padding: 12px 4px 12px 10px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden">
+                <span class="genis" style="font-size: 15px; line-height: 20px">Eser 2</span><span class="dar"></span>
+                <span style="font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(22px, 4vw, 44px); line-height: 1">25</span>
+              </div>
+            
+              <div style="flex: 25 1 0; min-width: 0; border-radius: 0 0 10px 10px; background: #111114; color: #FFFFFF; padding: 12px 4px 12px 10px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden">
+                <span class="genis" style="font-size: 15px; line-height: 20px">Eser 3</span><span class="dar"></span>
+                <span style="font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(22px, 4vw, 44px); line-height: 1">25</span>
+              </div>
+            
+              <div style="flex: 10 1 0; min-width: 0; border-radius: 0 0 10px 10px; background: #62626C; color: #FFFFFF; padding: 12px 4px 12px 10px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden">
+                <span class="genis" style="font-size: 15px; line-height: 20px">Sohbet</span><span class="dar"></span>
+                <span style="font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(22px, 4vw, 44px); line-height: 1">10</span>
+              </div>
+            
+          </div>
+          <p class="dar" style="margin: 12px 0 0; font-size: 15px; line-height: 24px; color: #4A4A52">Soldan sağa: Teknik çalışma, Eser 1, Eser 2, Eser 3, Sohbet</p>
+        </div>
+      
+      <p style="margin: 16px 0 0; font-size: 16px; line-height: 24px; color: #4A4A52">Dereceler: Pass 65, Merit 75, Distinction 85</p>
+    </section>
+
+    <section style="max-width: 1120px; margin: 0 auto; padding: 72px 24px 80px">
+      <h2 style="margin: 0 0 32px; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3.800vw, 42px); line-height: 1.150">Nasıl çalışmalı?</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 40px 48px">
+        
+          <div>
+            <svg aria-hidden="true" viewBox="0 0 300 130" style="display: block; width: 100%; max-width: 340px; height: auto">
+              <path d="M0 35H300M0 50H300M0 65H300M0 80H300M0 95H300" fill="none" stroke="#C9C9D1" stroke-width="1"></path>
+              <path d="M57 72V34M87 65V103M145 72V34" fill="none" stroke="#111114" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M42 72a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM86 65a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM130 72a8 6 0 1 0 16 0a8 6 0 1 0 -16 0Z" fill="#111114"></path>
+              <path d="M190 24H284V84H226L206 104V84H190Z" fill="none" stroke="#B3132B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            <h3 style="margin: 18px 0 0; font-size: 21px; line-height: 28px; font-weight: 700">Sohbeti önceden konuşarak çalışın</h3>
+            <p style="margin: 6px 0 0; color: #3F3F47">Sorular seviyeye göre eserler, besteci, form ve piyano üzerinedir. Metinden okunamaz.</p>
+          </div>
+        
+          <div>
+            <svg aria-hidden="true" viewBox="0 0 300 130" style="display: block; width: 100%; max-width: 340px; height: auto">
+              <path d="M0 35H300M0 50H300M0 65H300M0 80H300M0 95H300" fill="none" stroke="#C9C9D1" stroke-width="1"></path>
+              <path d="M47 72V34M83 65V103M133 58V96M183 65V103M247 72V34" fill="none" stroke="#111114" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M32 72a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM82 65a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM132 58a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM182 65a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM232 72a8 6 0 1 0 16 0a8 6 0 1 0 -16 0Z" fill="#111114"></path>
+              <path d="M216 28C222 6 258 6 264 28M240 24V25" fill="none" stroke="#B3132B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            <h3 style="margin: 18px 0 0; font-size: 21px; line-height: 28px; font-weight: 700">Teknik çalışma ezberden</h3>
+            <p style="margin: 6px 0 0; color: #3F3F47">Çekimde teknik çalışma notası görünmemeli; yalnızca yayımlanan istek listesine bakılabilir.</p>
+          </div>
+        
+      </div>
+    </section>
+
+    <section style="background: #111114; color: #FFFFFF">
+      <div style="max-width: 1120px; margin: 0 auto; padding: 72px 24px; display: flex; flex-wrap: wrap; gap: 48px 72px; align-items: center">
+        <svg role="img" aria-label="Kamera yandan bakar: yüz, eller ve klavyenin tamamı kadrajda" viewBox="0 0 460 300" style="flex: 1 1 340px; min-width: 0; max-width: 520px; height: auto">
+          <path d="M2 40V2H40M420 2H458V40M458 260V298H420M40 298H2V260" fill="none" stroke="#FF5468" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path d="M300 62H400V262H300V172H232V150H300Z" fill="#FFFFFF"></path>
+          <path d="M232 150H300V158H232Z" fill="#B3132B"></path>
+          <path d="M244 172V262" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"></path>
+          <circle cx="140" cy="72" r="24" fill="#C9C9D1"></circle>
+          <path d="M136 108C118 130 116 168 122 196H196L204 258M140 118C158 146 186 152 238 146" fill="none" stroke="#C9C9D1" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path d="M84 214H172M98 218V262M158 218V262" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"></path>
+        </svg>
+        <div style="flex: 1 1 380px; min-width: 0">
+          <h2 style="margin: 0 0 16px; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3.800vw, 42px); line-height: 1.150">Çekim kuralları</h2>
+          <ul style="margin: 0; padding: 0; list-style: none"><li style="padding: 13px 0; border-bottom: 1px solid #3A3A42; font-size: 18px; line-height: 27px">Tek, kurgusuz çekim; metronom yok.</li><li style="padding: 13px 0; border-bottom: 1px solid #3A3A42; font-size: 18px; line-height: 27px">Yandan sabit kamera: yüz, eller ve klavyenin tamamı.</li><li style="padding: 13px 0; border-bottom: 1px solid #3A3A42; font-size: 18px; line-height: 27px">Tek mikrofon; ses düzenlemesi yok.</li><li style="padding: 13px 0; border-bottom: 1px solid #3A3A42; font-size: 18px; line-height: 27px">Tercihen MP4, en fazla 2 GB, en az 720p.</li><li style="padding: 13px 0; border-bottom: 1px solid #3A3A42; font-size: 18px; line-height: 27px">Kimlik belgesi yüklenir.</li></ul>
+        </div>
+      </div>
+    </section>
+  </div>
+  <div class="sinav" id="rcm" hidden>
+    <section style="max-width: 1120px; margin: 0 auto; padding: 64px 24px 0">
+      <h2 style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: clamp(32px, 4.600vw, 52px); line-height: 1.120">RCM, canlı sınav</h2>
+      <p style="margin: 12px 0 0; max-width: 620px; font-size: 19px; line-height: 30px; color: #3F3F47">Kayıt gönderilmez; sınav Zoom üzerinden canlı yapılır.</p>
+      
+      <p style="margin: 16px 0 0; font-size: 16px; line-height: 24px; color: #4A4A52">Puan dağılımı seviyeye göre değişir. Dereceler: Pass 60, Honors 70, First Class 80, Distinction 90</p>
+    </section>
+
+    <section style="max-width: 1120px; margin: 0 auto; padding: 72px 24px 80px">
+      <h2 style="margin: 0 0 32px; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3.800vw, 42px); line-height: 1.150">Nasıl çalışmalı?</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 40px 48px">
+        
+          <div>
+            <svg aria-hidden="true" viewBox="0 0 300 130" style="display: block; width: 100%; max-width: 340px; height: auto">
+              <path d="M0 35H300M0 50H300M0 65H300M0 80H300M0 95H300" fill="none" stroke="#C9C9D1" stroke-width="1"></path>
+              <path d="M47 80V42M91 72V34M121 65V103M165 58V96M223 72V34M267 80V42" fill="none" stroke="#111114" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M32 80a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM76 72a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM120 65a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM164 58a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM208 72a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM252 80a8 6 0 1 0 16 0a8 6 0 1 0 -16 0Z" fill="#111114"></path>
+              <path d="M150 108L20 118L150 128M160 108L282 118L160 128" fill="none" stroke="#B3132B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            <h3 style="margin: 18px 0 0; font-size: 21px; line-height: 28px; font-weight: 700">En çok zamanı eserlere ayırın</h3>
+            <p style="margin: 6px 0 0; color: #3F3F47">8. seviyede 100 puanın 56’sı repertuvardan gelir.</p>
+          </div>
+        
+          <div>
+            <svg aria-hidden="true" viewBox="0 0 300 130" style="display: block; width: 100%; max-width: 340px; height: auto">
+              <path d="M0 35H300M0 50H300M0 65H300M0 80H300M0 95H300" fill="none" stroke="#C9C9D1" stroke-width="1"></path>
+              <path d="M47 72V34M83 65V103M133 58V96M183 65V103M247 72V34" fill="none" stroke="#111114" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M32 72a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM82 65a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM132 58a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM182 65a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM232 72a8 6 0 1 0 16 0a8 6 0 1 0 -16 0Z" fill="#111114"></path>
+              <path d="M216 28C222 6 258 6 264 28M240 24V25" fill="none" stroke="#B3132B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            <h3 style="margin: 18px 0 0; font-size: 21px; line-height: 28px; font-weight: 700">Ezber puanını kaçırmayın</h3>
+            <p style="margin: 6px 0 0; color: #3F3F47">8. seviyede ezber çalınan her eser 1,5 puan getirir.</p>
+          </div>
+        
+          <div>
+            <svg aria-hidden="true" viewBox="0 0 300 130" style="display: block; width: 100%; max-width: 340px; height: auto">
+              <path d="M0 35H300M0 50H300M0 65H300M0 80H300M0 95H300" fill="none" stroke="#C9C9D1" stroke-width="1"></path>
+              <path d="M43 80V42M87 72V34M117 58V96M161 50V88M205 58V96M263 72V34" fill="none" stroke="#111114" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M28 80a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM72 72a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM116 58a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM160 50a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM204 58a8 6 0 1 0 16 0a8 6 0 1 0 -16 0ZM248 72a8 6 0 1 0 16 0a8 6 0 1 0 -16 0Z" fill="#111114"></path>
+              <path d="M28 26C90 2 200 2 266 26" fill="none" stroke="#B3132B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            <h3 style="margin: 18px 0 0; font-size: 21px; line-height: 28px; font-weight: 700">Bir prova sınavı yapın</h3>
+            <p style="margin: 6px 0 0; color: #3F3F47">Zoom ayarını, kamera açısını ve sesi önceden deneyin.</p>
+          </div>
+        
+      </div>
+    </section>
+
+    <section style="background: #111114; color: #FFFFFF">
+      <div style="max-width: 1120px; margin: 0 auto; padding: 72px 24px; display: flex; flex-wrap: wrap; gap: 48px 72px; align-items: center">
+        <svg role="img" aria-label="Kamera yandan bakar: yüz, eller ve klavyenin tamamı kadrajda" viewBox="0 0 460 300" style="flex: 1 1 340px; min-width: 0; max-width: 520px; height: auto">
+          <path d="M2 40V2H40M420 2H458V40M458 260V298H420M40 298H2V260" fill="none" stroke="#FF5468" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path d="M300 62H400V262H300V172H232V150H300Z" fill="#FFFFFF"></path>
+          <path d="M232 150H300V158H232Z" fill="#B3132B"></path>
+          <path d="M244 172V262" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"></path>
+          <circle cx="140" cy="72" r="24" fill="#C9C9D1"></circle>
+          <path d="M136 108C118 130 116 168 122 196H196L204 258M140 118C158 146 186 152 238 146" fill="none" stroke="#C9C9D1" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path d="M84 214H172M98 218V262M158 218V262" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"></path>
+        </svg>
+        <div style="flex: 1 1 380px; min-width: 0">
+          <h2 style="margin: 0 0 16px; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3.800vw, 42px); line-height: 1.150">Sınav günü</h2>
+          <ul style="margin: 0; padding: 0; list-style: none"><li style="padding: 13px 0; border-bottom: 1px solid #3A3A42; font-size: 18px; line-height: 27px">Kurulum belgelerini en az 24–48 saat önce okuyun.</li><li style="padding: 13px 0; border-bottom: 1px solid #3A3A42; font-size: 18px; line-height: 27px">Zoom’u en az 24 saat önce güncelleyin.</li><li style="padding: 13px 0; border-bottom: 1px solid #3A3A42; font-size: 18px; line-height: 27px">Odaya en erken 5 dakika önce girin.</li></ul>
+        </div>
+      </div>
+    </section>
+  </div>
+  </main>
+  <footer><div style="max-width: 1120px; margin: 0 auto; padding: 28px 24px; font-size: 15px; line-height: 24px; color: #5D5D66">Sınav kurumlarıyla bağlantımız yoktur. İletişim: <a href="mailto:pianoexamassistant@gmail.com">pianoexamassistant@gmail.com</a></div></footer>
+</div>
+</body>
+</html>
