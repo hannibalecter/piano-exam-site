@@ -8,6 +8,8 @@
     keys.forEach(function (k) { k.setAttribute('aria-pressed', String(k.dataset.sinav === id)); });
   }
   function fromAddress() { show(location.hash.slice(1)); window.scrollTo(0, 0); }
+  var dil = document.querySelector('[data-dil]'); // dil değişince seçili sınav kalır
+  if (dil) dil.addEventListener('click', function () { dil.hash = location.hash; });
   keys.forEach(function (k) {
     k.addEventListener('click', function () { show(k.dataset.sinav); history.replaceState(null, '', '#' + k.dataset.sinav); });
   });
